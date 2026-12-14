@@ -10,6 +10,7 @@ import SevicePage from "../Pages/Service";
 import CasePage from "../Pages/CasePage";
 import About from "../Pages/About";
 import DentalTourismPage from "../Pages/DentalTourismPage";
+import PrivacyPolicy from "../Pages/PrivacyPolicy";
 
 
 
@@ -20,6 +21,7 @@ let Routers = createBrowserRouter([
   { path : "CasePage", element: <CasePage /> },
   { path : "Aboutus", element: <About /> },
   { path : "DentalTourism", element: <DentalTourismPage /> },
+  { path : "privacy-policy", element: <PrivacyPolicy /> },
 
 
   

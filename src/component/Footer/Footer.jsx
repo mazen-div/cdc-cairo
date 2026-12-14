@@ -82,6 +82,7 @@ const Footer = () => {
             <li><a href="/#team">Team</a></li>
             <li><a href="/#testimonials">Testimonials</a></li>
             <li><a href="/#contact">Contact</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
           </ul>
         </Col>
         <Col lg={2} className="mt-2">
